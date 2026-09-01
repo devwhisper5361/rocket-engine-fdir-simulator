@@ -1,0 +1,2 @@
+# Dependencies for results/plots.py (post-run telemetry analysis)
+matplotlib>=3.7
